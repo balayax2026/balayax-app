@@ -1,0 +1,184 @@
+<!DOCTYPE html>
+<html lang="so">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Balayax Manager</title>
+<meta name="theme-color" content="#0b7a5b">
+<link rel="icon" sizes="192x192" href="data:image/png;base64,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">
+<link rel="apple-touch-icon" href="data:image/png;base64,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">
+<style>
+:root{--bg:#f4f2f9;--card:#fff;--tx:#1b1724;--mut:#6d6879;--ac:#0b7a5b;--ac2:#14a57a;--bad:#c62828;--ok:#1b7f4b;--ln:#e4dfee}
+@media (prefers-color-scheme:dark){:root{--bg:#121016;--card:#1e1b25;--tx:#f1eef7;--mut:#a9a3b8;--ac:#0f8a67;--ac2:#2cc495;--bad:#ff8a80;--ok:#6fdc9f;--ln:#322e3d}}
+*{box-sizing:border-box}[hidden]{display:none!important}
+body{background:var(--bg);color:var(--tx);font:16px system-ui,sans-serif;max-width:560px;margin:auto;padding:0 14px 40px}
+header{background:linear-gradient(135deg,var(--ac),var(--ac2));color:#fff;margin:0 -14px 16px;padding:22px 18px;border-radius:0 0 26px 26px;display:flex;gap:12px;align-items:center}
+.logo{width:46px;height:46px;border-radius:14px;background:#fff;color:#0b7a5b;font:800 26px system-ui;display:grid;place-items:center}
+header b{font-size:21px;display:block}header span{font-size:13px;opacity:.85}
+.c{background:var(--card);border:1px solid var(--ln);border-radius:18px;padding:16px;margin:12px 0}
+.hero{text-align:center}.big{font-size:36px;font-weight:800}.m{color:var(--mut);font-size:14px;word-break:break-word}
+.stats{display:flex;gap:10px;margin-top:12px}.stats div{flex:1;background:var(--bg);border-radius:12px;padding:10px}.stats b{display:block;font-size:22px}
+label{display:block;font-size:14px;margin:10px 0 4px;color:var(--mut)}
+input{width:100%;min-height:46px;font:inherit;padding:11px;border-radius:12px;border:1px solid var(--ln);background:var(--bg);color:var(--tx)}
+button,a.b{font:inherit;font-weight:600;border:0;border-radius:12px;padding:13px;background:var(--ac);color:#fff;text-decoration:none;text-align:center;width:100%;display:block;margin-top:12px}
+button.s{background:transparent;color:var(--tx);border:1px solid var(--ln)}
+summary{font-weight:700;font-size:17px;cursor:pointer;color:var(--ac2)}
+.top{display:flex;gap:12px;align-items:center}.av{width:44px;height:44px;border-radius:50%;background:var(--ac);color:#fff;display:grid;place-items:center;font-weight:700;flex:none}
+.grow{flex:1;min-width:0}.amt{font-weight:800;font-size:19px}.late{color:var(--bad);font-weight:700}.ok{color:var(--ok);font-weight:700}
+.tabs{display:flex;gap:6px;margin:10px 0}.tabs button{margin:0;padding:9px 4px;font-size:14px}.tabs button:not(.on){background:transparent;color:var(--tx);border:1px solid var(--ln)}
+.acts{display:flex;gap:8px}.acts>*{flex:1}.del{background:transparent;color:var(--bad);padding:8px;font-size:14px}.row{display:flex;gap:8px}.row input{flex:1;min-width:0}.row button{width:auto;margin:0}
+</style>
+</head>
+<body>
+<header><div class="logo">B</div><div><b>Balayax Manager</b><span>Buugga deynta meheraddaada</span></div></header>
+<div id="err" class="late"></div>
+
+<form id="login" class="c">
+<label for="em">Email</label><input id="em" type="email" required>
+<label for="pw">Password</label><input id="pw" type="password" required>
+<button>Gal</button>
+<button type="button" class="s" id="forgot">Password-ka ma illowday?</button>
+</form>
+
+<main id="app" hidden>
+<div class="c hero"><div class="m">Lacagta kaa maqan</div><div class="big" id="total">$0.00</div>
+<div class="stats"><div><b id="count">0</b><span class="m">deyn furan</span></div><div><b id="due">0</b><span class="m">wakhtigii gaaray</span></div></div></div>
+<details class="c"><summary>+ Ku dar deyn cusub</summary>
+<form id="f">
+<label for="n">Magaca oo buuxa</label><input id="n" maxlength="100" required>
+<label for="p">Nambarka telefoonka</label><input id="p" type="tel" maxlength="30" required>
+<label for="a">Lacagta ($)</label><input id="a" type="number" step="0.01" min="0.01" required>
+<label for="d1">Taariikhda uu amaahday</label><input id="d1" type="date" required>
+<label for="d2">Taariikhda uu soo celinayo</label><input id="d2" type="date" required>
+<button>Kaydi</button>
+</form></details>
+<input id="q" placeholder="🔍 Raadi magac ama nambar">
+<div class="tabs"><button type="button" data-f="all" class="on">Dhammaan</button><button type="button" data-f="due">Wakhtigii gaaray</button><button type="button" data-f="paid">La bixiyey</button></div>
+<div id="list"></div>
+<button type="button" class="s" id="csv">⬇️ Soo deji warbixin (Excel)</button>
+</main>
+<div id="who" hidden><div class="m" id="uid"></div><button class="s" id="out">Ka bax</button></div>
+
+<script type="module">
+import {initializeApp} from "https://www.gstatic.com/firebasejs/13.5.1/firebase-app.js";
+import {getAuth,signInWithEmailAndPassword,sendPasswordResetEmail,onAuthStateChanged,signOut} from "https://www.gstatic.com/firebasejs/13.5.1/firebase-auth.js";
+import {getFirestore,collection,doc,addDoc,deleteDoc,onSnapshot,runTransaction,serverTimestamp} from "https://www.gstatic.com/firebasejs/13.5.1/firebase-firestore.js";
+
+const app=initializeApp({
+  apiKey:"AIzaSyBeN3H2YWLqMkguKsFF1sVFgHRGjZdrA4I",
+  authDomain:"balayax-ed6cb.firebaseapp.com",
+  projectId:"balayax-ed6cb",
+  storageBucket:"balayax-ed6cb.firebasestorage.app",
+  messagingSenderId:"216361784908",
+  appId:"1:216361784908:web:73ddf91d574082944386e9"
+});
+const auth=getAuth(app),db=getFirestore(app),$=i=>document.getElementById(i);
+let L=[],stop=null,filter='all';
+// Money is stored in cents to avoid rounding errors.
+const usd=c=>'$'+(c/100).toFixed(2),cents=v=>Math.round(Number(v)*100);
+const day=()=>{const d=new Date();return new Date(d-d.getTimezoneOffset()*6e4).toISOString().slice(0,10)};
+function el(t,txt,c){const e=document.createElement(t);if(txt!=null)e.textContent=txt;if(c)e.className=c;return e}
+const fail=e=>{$('err').textContent=e.code==='permission-denied'
+  ?'Akoonkan weli looma oggolaan. Ku dar UID-ga hoose ururka "staff".'
+  :'Khalad: '+(e.code||e.message)};
+
+function draw(){
+  const t=day(),q=$('q').value.toLowerCase(),open=L.filter(x=>x.a>x.paid);
+  $('total').textContent=usd(open.reduce((s,x)=>s+x.a-x.paid,0));
+  $('count').textContent=open.length;
+  $('due').textContent=open.filter(x=>x.d2<=t).length;
+  const rows=L.filter(x=>(x.n+' '+x.p).toLowerCase().includes(q)&&(filter==='all'||(filter==='paid'?x.a<=x.paid:x.a>x.paid&&x.d2<=t)))
+    .sort((a,b)=>(a.a<=a.paid)-(b.a<=b.paid)||a.d2.localeCompare(b.d2));
+  $('list').replaceChildren(...rows.map(x=>{
+    const c=el('div',null,'c'),r=x.a-x.paid;
+    const top=el('div',null,'top'),info=el('div',null,'grow');
+    info.append(el('b',x.n),el('div',x.p,'m'));
+    top.append(el('div',(x.n[0]||'?').toUpperCase(),'av'),info,el('div',usd(r),'amt'));
+    c.append(top,el('div','Deyn: '+usd(x.a)+' · Amaahday: '+x.d1+' · Celin: '+x.d2,'m'));
+    const del=el('button','🗑️ Tirtir','del');
+    del.onclick=async()=>{
+      if(!confirm('Ma tirtiraa deynta '+x.n+' ('+usd(x.a)+')? Lama soo celin karo.'))return;
+      try{await deleteDoc(doc(db,'debts',x.id))}
+      catch(e){$('err').textContent=e.code==='permission-denied'?'Tirtirid lama oggola: cusboonaysii Rules-ka Firebase.':'Khalad: '+e.message;scrollTo(0,0)}
+    };
+    if(r<=0){c.append(el('div','✅ Wuu bixiyey','ok'),del);return c}
+    if(x.d2<=t)c.append(el('div',x.d2<t?'Wuu dib dhacay':'Maanta ayay ku egtahay','late'));
+    const text='Asc '+x.n+', waxaan ku xasuusinaynaa deynta '+usd(r)+' oo ku eg '+x.d2+'. Mahadsanid.';
+    const s=el('a','✉️ SMS','b');
+    s.href='sms:'+x.p.replace(/[^\d+]/g,'')+'?body='+encodeURIComponent(text);
+    const inp=el('input');inp.type='number';inp.step='0.01';inp.min='0.01';inp.placeholder='Lacagta uu hadda bixiyey';
+    const pay=el('button','Diiwaan geli bixinta','s');
+    pay.onclick=async()=>{
+      const v=cents(inp.value);
+      if(!(v>0&&v<=r)){inp.value='';return}
+      pay.disabled=true;
+      try{
+        const ref=doc(db,'debts',x.id);
+        await runTransaction(db,async tx=>{
+          const d=(await tx.get(ref)).data();
+          if(d.paid+v>d.a)throw new Error('Lacagtu way ka badan tahay haraaga');
+          tx.update(ref,{paid:d.paid+v});
+        });
+      }catch(e){fail(e);pay.disabled=false}
+    };
+    pay.textContent='Bixiyey';
+    const row=el('div',null,'row');row.style.marginTop='10px';row.append(inp,pay);
+    const num=x.p.replace(/\D/g,'');
+    // Local numbers get the 252 country code for WhatsApp.
+    const intl=x.p.trim().startsWith('+')||num.startsWith('252')?num:'252'+num.replace(/^0/,'');
+    const wa=el('a','WhatsApp','b');wa.href='https://wa.me/'+intl+'?text='+encodeURIComponent(text);
+    const call=el('a','📞 Wac','b');call.href='tel:'+x.p.replace(/[^\d+]/g,'');
+    const acts=el('div',null,'acts');acts.append(s,wa,call);
+    c.append(acts,row,del);
+    return c;
+  }));
+}
+
+onAuthStateChanged(auth,user=>{
+  if(stop){stop();stop=null}
+  L=[];draw();$('err').textContent='';
+  $('login').hidden=!!user;$('app').hidden=true;$('who').hidden=!user;
+  if(!user)return;
+  $('uid').textContent=user.email+' · UID: '+user.uid;
+  stop=onSnapshot(collection(db,'debts'),snap=>{
+    $('app').hidden=false;
+    L=snap.docs.map(d=>({id:d.id,...d.data()}));draw();
+  },fail);
+});
+$('login').onsubmit=async e=>{
+  e.preventDefault();$('err').textContent='';
+  try{await signInWithEmailAndPassword(auth,$('em').value.trim(),$('pw').value);$('pw').value=''}catch(x){fail(x)}
+};
+$('out').onclick=()=>signOut(auth);
+$('q').oninput=draw;
+document.querySelectorAll('.tabs button').forEach(b=>b.onclick=()=>{
+  filter=b.dataset.f;document.querySelectorAll('.tabs button').forEach(o=>o.classList.toggle('on',o===b));draw();
+});
+$('forgot').onclick=async()=>{
+  const m=$('em').value.trim();
+  if(!m){$('err').textContent='Marka hore email-kaaga qor.';return}
+  try{await sendPasswordResetEmail(auth,m);$('err').textContent='Haddii email-kaasi diiwaan gashan yahay, fariin ayaa loo diray.'}catch(x){fail(x)}
+};
+$('csv').onclick=()=>{
+  // Quote every cell and neutralise spreadsheet formulas.
+  const cell=v=>'"'+String(v).replace(/^[=+\-@]/,"'$&").replace(/"/g,'""')+'"';
+  const rows=[['Magaca','Telefoon','Deyn','La bixiyey','Haraaga','Amaahday','Celin'],
+    ...L.map(x=>[x.n,x.p,x.a/100,x.paid/100,(x.a-x.paid)/100,x.d1,x.d2])];
+  const u=URL.createObjectURL(new Blob(['\ufeff'+rows.map(r=>r.map(cell).join(',')).join('\n')],{type:'text/csv'}));
+  const a=el('a');a.href=u;a.download='balayax-'+day()+'.csv';a.click();URL.revokeObjectURL(u);
+};
+$('d1').value=day();
+$('f').onsubmit=async e=>{
+  e.preventDefault();$('err').textContent='';
+  if($('d2').value<$('d1').value){$('err').textContent='Taariikhda celintu kama horrayn karto amaahda.';return}
+  const b=e.submitter;b.disabled=true;
+  try{
+    await addDoc(collection(db,'debts'),{n:$('n').value.trim(),p:$('p').value.trim(),a:cents($('a').value),paid:0,
+      d1:$('d1').value,d2:$('d2').value,by:auth.currentUser.uid,at:serverTimestamp()});
+    e.target.reset();$('d1').value=day();
+  }catch(x){fail(x)}
+  b.disabled=false;
+};
+</script>
+</body>
+</html>
